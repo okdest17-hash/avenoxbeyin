@@ -2,6 +2,9 @@
 *.md
 *.txt
 
+# Diğer git reposu (submodule olarak yönetilmeli)
+/avenoxbeyin
+
 # Python
 __pycache__/
 *.py[cod]
