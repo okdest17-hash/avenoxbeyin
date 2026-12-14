@@ -1,0 +1,23 @@
+# Beyin konuşmaları ve notlar
+*.md
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# IDE'ler
+.idea/
+*.swp
+*.swo
+
+# Log dosyaları
+*.log
+
+# Sistem
+.DS_Store
+Thumbs.db

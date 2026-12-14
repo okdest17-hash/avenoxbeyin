@@ -1,0 +1,18 @@
+{
+  "beyin-v3": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 '/home/a/Documents/3- Local 2 Beyin/.claude/scripts/beyin_v3_hook.py' --vault '/home/a/Documents/3- Local 2 Beyin' --state /home/a/.local/state/beyin-v3/4e7cb07edeb141b4 --harness bionic --event PreInvocation",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 '/home/a/Documents/3- Local 2 Beyin/.claude/scripts/beyin_v3_hook.py' --vault '/home/a/Documents/3- Local 2 Beyin' --state /home/a/.local/state/beyin-v3/4e7cb07edeb141b4 --harness bionic --event Stop",
+        "timeout": 5
+      }
+    ]
+  }
+}
